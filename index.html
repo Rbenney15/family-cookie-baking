@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Family cookie baking day</title>
+<meta name="claude:search" content="A Christmas cookie recipe page for a tablet in the kitchen. Six recipe cards open to a tick-off ingredient checklist with the baking steps below, batch scaling, and step timers with a chime. A combined shopping list adds up ingredients across recipes. Cranberry red with a pine garland, lights and ornaments around the edges. Also: recipe cards, cookbook, baking checklist.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--red:#ab1b2d;--deep:#7c0f1f;--ink:#2d1513;--soft:#6b4a45;--snow:#fff;--gold:#f4c24b;--line:#ecd9d6;--f:clamp(22px,5.6vw,56px)}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#0d3325;color:var(--ink);font:17px/1.5 Figtree,system-ui,sans-serif;overflow:hidden;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:"Berkshire Swash",Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+button,a.btn{font:600 16px/1.2 Figtree,system-ui,sans-serif;min-height:46px;padding:10px 18px;border:0;border-radius:23px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;touch-action:manipulation}
+:focus-visible{outline:3px solid #1d6fd1;outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#decor{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+#decor .tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.35}}
+#panel{position:fixed;inset:calc(var(--f)*.6);background:var(--red);display:flex;flex-direction:column;overflow:hidden}
+#scroll{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;padding:calc(var(--f)*.6 + 18px) calc(var(--f)*.45 + 14px) calc(var(--f)*.7 + 24px)}
+.wrap{max-width:1120px;margin:0 auto}
+.top{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;color:#fff;margin-bottom:22px}
+.top h1{font-size:clamp(32px,5.4vw,52px)}
+.gold{background:var(--gold);color:var(--ink)}
+.ghost{background:var(--deep);color:#fff}
+.pale{background:#f8e6e3;color:var(--ink)}
+</style>
+<div id="panel"><main id="scroll"><div class="wrap">
+
+<style>
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:20px}
+@media(min-width:700px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:960px){#cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:var(--snow);color:var(--ink);border-radius:14px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;box-shadow:0 6px 0 var(--deep);touch-action:manipulation}
+.card:active{transform:translateY(4px);box-shadow:0 2px 0 var(--deep)}
+.card svg{display:block;width:100%;height:clamp(130px,19vw,180px)}
+@media(min-width:960px) and (max-height:900px){.card svg{height:clamp(110px,17vh,160px)}}
+.card div{padding:14px 18px 16px}
+.card h2{font-size:26px}
+.card p{margin:6px 0 0;color:var(--soft)}
+.card .prog{color:var(--ink);font-weight:600}
+</style>
+<section id="home">
+  <div class="top"><h1>Family cookie baking day</h1><a class="btn gold" href="#shopping">Shopping list for all</a></div>
+  <div id="cards"></div>
+</section>
+
+<style>
+.sheet{background:var(--snow);border-radius:16px;overflow:hidden;box-shadow:0 6px 0 var(--deep)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-bottom:16px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 38%;min-height:190px}
+.hero>div{padding:24px 26px}
+.hero h1{font-size:clamp(32px,5vw,48px)}
+.hero svg{width:100%;height:100%;display:block}
+.facts{display:flex;flex-wrap:wrap;gap:8px 26px;margin:16px 0 0}
+.facts div{display:flex;flex-direction:column-reverse}
+.facts dt{color:var(--soft);font-size:15px}.facts dd{margin:0;font-weight:700;font-size:20px}
+.body{padding:24px 26px 30px}
+.head{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.head h2{font-size:30px}
+.seg{display:flex;align-items:center;gap:6px}
+.seg button{min-width:52px;padding:10px 12px;background:#f8e6e3;color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--red);color:#fff}
+.list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));column-gap:32px}
+.list label{height:100%;display:flex;gap:14px;align-items:center;min-height:56px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-size:18px;line-height:1.35;touch-action:manipulation}
+.list input{appearance:none;-webkit-appearance:none;flex:none;width:32px;height:32px;margin:0;border:2.5px solid var(--red);border-radius:8px;background:#fff;cursor:pointer}
+.list input:checked{background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='white' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/26px no-repeat}
+.list input:checked+span{color:var(--soft);text-decoration:line-through;text-decoration-thickness:1px}
+.list .g{white-space:nowrap}.list small{font-size:15px;color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;margin:16px 0 34px}
+.row p{margin:0;font-weight:700;font-size:18px}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line);font-size:19px;line-height:1.5}
+.steps p{margin:9px 0 0;max-width:66ch}
+.num{width:48px;height:48px;min-height:48px;padding:0;border-radius:50%;background:var(--gold);color:var(--ink);font-size:20px;font-weight:700}
+.num[aria-pressed=true]{background:var(--red);color:#fff}
+.done p{color:var(--soft);text-decoration:line-through;text-decoration-thickness:1px}
+.tb{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.tip{background:#fdf0cc;border-radius:12px;padding:14px 18px;margin:20px 0 0}
+.src{margin:18px 0 0;color:var(--soft);font-size:15px}.src a{color:var(--deep)}
+@media(max-width:560px){.hero{grid-template-columns:1fr}.hero svg{height:130px;order:-1}.hero>div,.body{padding:18px 16px}.steps li{gap:12px}}
+</style>
+<section id="recipe" hidden></section>
+<section id="shop" hidden></section>
+</div></main>
+
+<style>
+#dock{background:var(--deep);color:#fff;display:flex;flex-wrap:wrap;gap:10px;padding:12px calc(var(--f)*.45 + 14px) calc(var(--f)*.45 + 10px)}
+#dock:empty{display:none}
+.timer{display:flex;align-items:center;gap:10px;background:#fff;color:var(--ink);border-radius:14px;padding:8px 8px 8px 16px}
+.timer a{color:inherit;text-decoration:none;font-size:15px;line-height:1.25}
+.timer b{display:block;font-size:24px;font-variant-numeric:tabular-nums}
+.timer button{padding:8px 14px}
+.timer.up{background:var(--gold);animation:up 1s ease-in-out infinite}
+@keyframes up{50%{background:#fff}}
+</style>
+<div id="dock" aria-label="Timers"></div></div>
+<div id="say" role="alert" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></div>
+<svg id="decor" aria-hidden="true"></svg>
+
+<script>
+{
+// ---------- Recipes ----------
+// Ingredient: [amount, unit, name, shopping key, grams]. Steps: text, or [text, [timer label, minutes]].
+const R=[
+{id:'chocolate-chip',name:'Chocolate chip',art:'chip',bg:'#f4c24b',oven:'350°F',bake:'12 to 15 min',makes:12,chill:'30 min',
+ ing:[[.5,'cup','granulated sugar','sugar'],[.75,'cup','brown sugar, packed','brown'],[1,'tsp','salt','salt'],[.5,'cup','unsalted butter, melted','butter'],[1,'','large egg','egg'],[1,'tsp','vanilla extract','vanilla'],[1.25,'cup','all-purpose flour','flour'],[.5,'tsp','baking soda','soda'],[8,'oz','milk or semi-sweet chocolate chunks','chunks']],
+ steps:['In a large bowl, whisk the sugars, salt and melted butter into a smooth paste with no lumps.',
+ 'Whisk in the egg and vanilla. Keep beating until light ribbons fall off the whisk and sit on the surface for a moment before sinking in.',
+ 'Sift in the flour and baking soda, then fold with a spatula. Stop as soon as it comes together, since overmixing makes the cookies cakey.',
+ ['Fold in the chocolate chunks, then chill the dough for at least 30 minutes. Overnight gives a deeper, more toffee-like flavor.',['Chill',30]],
+ 'Heat the oven to 350°F (180°C) and line a baking sheet with parchment.',
+ 'Scoop the dough with an ice cream scoop. Leave at least 4 inches between cookies and 2 inches from the edges of the pan so they can spread.',
+ ['Bake 12 to 15 minutes, until the edges have just started to brown.',['Bake',12]],
+ 'Cool completely before serving.']},
+{id:'m-and-m',name:'M&amp;M pudding',art:'candy',bg:'#bfe1e8',oven:'350°F',bake:'9 to 11 min',makes:54,
+ ing:[[2.5,'cup','flour','flour'],[1.5,'tsp','baking soda','soda'],[.5,'tsp','salt','salt'],[1,'cup','butter, softened','butter'],[.75,'cup','sugar','sugar'],[.75,'cup','brown sugar, packed','brown'],[1,'box','instant pudding mix, vanilla or chocolate <small>(4-serving size)</small>','pudding'],[2,'','eggs','egg'],[1,'tsp','vanilla','vanilla'],[2,'cup','M&amp;Ms','mms']],
+ steps:['Heat the oven to 350°F. Mix the flour, baking soda and salt in a medium bowl and set it aside.',
+ 'In a large bowl, beat the butter and both sugars on medium for about a minute, until fluffy. Scrape down the sides.',
+ 'Beat in the pudding mix as dry powder (don’t make the pudding). Add the eggs one at a time, then the vanilla.',
+ 'Turn the mixer to low and gradually add the flour mixture. Stir in the M&amp;Ms by hand.',
+ 'Drop rounded tablespoons of dough about 2 inches apart on ungreased cookie sheets.',
+ ['Bake 9 to 11 minutes, until light brown.',['Bake',9]],
+ ['Cool 2 minutes on the sheet, then move to a rack to cool completely.',['Cool',2]]],
+ src:['Steps adapted from Betty Crocker','https://bettycrocker.com/recipes/mms-pudding-cookies/a279cbd5-aebe-4973-9aa5-11266e2dd52f']},
+{id:'peanut-butter-blossoms',name:'Peanut butter blossoms',art:'kiss',bg:'#f6cfcb',oven:'375°F',bake:'8 to 10 min',makes:36,
+ ing:[[.75,'cup','creamy peanut butter','pb',188],[.5,'cup','unsalted butter, softened','butter',113],[.5,'cup','granulated sugar, plus more for rolling','sugar',100],[.5,'cup','light brown sugar, packed','brown',110],[.25,'tsp','salt','salt'],[1,'','large egg, room temperature','egg'],[1,'tsp','vanilla extract','vanilla'],[1.5,'cup','all-purpose flour','flour',180],[.5,'tsp','baking soda','soda'],[36,'','Hershey’s Kisses, unwrapped','kisses']],
+ steps:['Heat the oven to 375°F and line the cookie sheets with parchment. Unwrap all the Kisses now, because you’ll need them fast later.',
+ 'Beat the peanut butter, butter, both sugars and salt on medium until creamy.',
+ 'Beat in the egg and vanilla, scraping down the bowl once or twice.',
+ 'Add the flour and baking soda and mix on low until just combined.',
+ 'Roll the dough into 1-inch balls, then roll each ball in granulated sugar. Set them 2 inches apart on the sheets.',
+ ['Bake 8 to 10 minutes, until puffy, slightly cracked and lightly golden underneath.',['Bake',8]],
+ 'Right away, press a Kiss into the center of each cookie. The edges will crack, and that’s how they should look.',
+ 'Cool completely. The chocolate stays soft for a while, so don’t stack them early.'],
+ src:['Steps adapted from Preppy Kitchen','https://preppykitchen.com/peanut-butter-blossoms/#recipe']},
+{id:'thumbprints',name:'Thumbprints',art:'jam',bg:'#f4c24b',oven:'375°F',bake:'11 min',chill:'30 min',
+ ing:[[1,'cup','unsalted butter, softened','butter',226],[1/3,'cup','sugar','sugar',70],[1/3,'cup','light brown sugar, tightly packed','brown',70],[1,'','large egg yolk','yolk'],[.75,'tsp','vanilla extract','vanilla'],[2.25,'cup','all-purpose flour','flour',280],[2,'tsp','cornstarch','cornstarch'],[.5,'tsp','salt','salt'],[.5,'cup','sugar, for rolling <small>(optional)</small>','sugar'],[1/3,'cup','jam or preserves, any flavor','jam',105]],
+ steps:['Beat the butter until creamy. Scrape down the bowl, add both sugars, and beat for 30 to 60 seconds, working up to medium-high.',
+ 'Add the egg yolk and vanilla and beat well.',
+ 'In a separate bowl, whisk the flour, cornstarch and salt.',
+ 'With the mixer on low, gradually add the flour mixture. The dough will look dry and crumbly, so stop to scrape the bowl, and finish by hand if the mixer strains.',
+ 'Scoop 1-tablespoon balls and roll them very smooth. No cracks or seams now means fewer cracks in the oven.',
+ 'Roll the balls in sugar if you like and set them on a wax-paper-covered plate. Gently press a dent in each with your thumb or the back of a teaspoon.',
+ ['Freeze the shaped dough for 30 minutes.',['Freeze',30]],
+ 'Heat the oven to 375°F (190°C). Microwave the jam for 5 to 10 seconds, until it stirs easily but isn’t hot.',
+ 'Fill each thumbprint to the brim with jam. Set the cookies at least 2 inches apart on a parchment-lined sheet.',
+ ['Bake 11 minutes, or until the edges just begin to turn golden.',['Bake',11]],
+ 'Cool completely on the baking sheet. The jam stays hot longer than the cookie does.']},
+{id:'hermits',name:'Hermits',art:'raisin',bg:'#bfe1e8',oven:'350°F',bake:'10 to 12 min',
+ ing:[[.5,'cup','butter, room temperature','butter'],[1,'cup','dark brown sugar, packed','dark'],[2,'','large eggs','egg'],[.5,'tsp','vanilla extract','vanilla'],[1.75,'cup','all-purpose flour','flour'],[1,'tsp','baking soda','soda'],[.5,'tsp','salt','salt'],[.5,'tsp','cinnamon','cinnamon'],[.125,'tsp','allspice','allspice'],[.125,'tsp','nutmeg','nutmeg'],[1,'cup','raisins','raisins']],
+ steps:['Heat the oven to 350°F and line the baking sheets with parchment.',
+ 'Cream the butter and brown sugar on medium speed. Add the eggs and beat about 2 minutes, until pale and thick, then beat in the vanilla.',
+ 'On low speed, mix in the flour, baking soda, salt, cinnamon, allspice and nutmeg.',
+ 'Add the raisins, folding them in with a wooden spoon if the dough is stiff.',
+ 'Drop tablespoons of dough about 2 inches apart on the sheets.',
+ ['Bake 10 to 12 minutes. The edges should be set while the centers still look moist.',['Bake',10]],
+ ['Cool 2 minutes on the sheet, then move to a rack.',['Cool',2]]],
+ tip:'The original recipe also adds 1 cup chopped dates and 1 cup chopped walnuts or pecans along with the raisins.',
+ src:['Steps adapted from Foodess','https://foodess.com/spiced-date-raisin-cookies-hermit-cookies/#wprm-recipe-container-4613']},
+{id:'oatmeal-chocolate-chip',name:'Oatmeal chocolate chip',art:'oat',bg:'#f6cfcb',oven:'350°F',bake:'13 to 14 min',chill:'45 min',
+ ing:[[1.5,'cup','all-purpose flour','flour',188],[1,'tsp','ground cinnamon <small>(optional)</small>','cinnamon'],[1,'tsp','baking soda','soda'],[.75,'tsp','salt','salt'],[1,'cup','unsalted butter, softened','butter',226],[1,'cup','light or dark brown sugar, packed','brown',200],[.5,'cup','granulated sugar','sugar',100],[2,'','large eggs, room temperature','egg'],[2,'tsp','pure vanilla extract','vanilla'],[3,'cup','old-fashioned whole rolled oats','oats',255],[1.75,'cup','semi-sweet chocolate chips','chips',315],[0,'','Flaky sea salt, for sprinkling <small>(optional)</small>','flaky']],
+ steps:['Whisk the flour, cinnamon, baking soda and salt in a medium bowl and set it aside.',
+ 'In a large bowl, beat the butter and both sugars on medium-high for about 3 minutes, until creamy.',
+ 'Add the eggs and vanilla and beat on high for about a minute. Scrape down the bowl.',
+ 'Mix in the dry ingredients on low, then the oats and chocolate chips. The dough will be thick and sticky.',
+ ['Cover and refrigerate for at least 45 minutes.',['Chill',45]],
+ 'Heat the oven to 350°F (177°C) and line the baking sheets with parchment.',
+ 'Scoop about 2 tablespoons of dough per cookie and space them 3 inches apart.',
+ ['Bake 13 to 14 minutes, until the sides are lightly browned. The centers will look very soft.',['Bake',13]],
+ ['Cool 5 minutes on the sheet, then move to a rack. Sprinkle with flaky salt while warm if you like.',['Cool',5]]],
+ tip:'If you chill this dough for more than a few hours, let it sit out for 30 minutes before scooping.',
+ src:['Steps adapted from Sally’s Baking Addiction','https://sallysbakingaddiction.com/oatmeal-chocolate-chip-cookies/#tasty-recipes-67799']}
+];
+// Shopping list: key -> [label, unit]
+const SHOP={butter:['Butter, unsalted','cup'],flour:['All-purpose flour','cup'],sugar:['Granulated sugar','cup'],brown:['Light brown sugar','cup'],dark:['Dark brown sugar','cup'],egg:['Large eggs',''],vanilla:['Vanilla extract','tsp'],soda:['Baking soda','tsp'],salt:['Salt','tsp'],cornstarch:['Cornstarch','tsp'],cinnamon:['Ground cinnamon','tsp'],allspice:['Allspice','tsp'],nutmeg:['Nutmeg','tsp'],oats:['Old-fashioned rolled oats','cup'],pb:['Creamy peanut butter','cup'],pudding:['Instant pudding mix','box'],chunks:['Chocolate chunks','oz'],chips:['Semi-sweet chocolate chips','cup'],mms:['M&amp;Ms','cup'],kisses:['Hershey’s Kisses',''],raisins:['Raisins','cup'],jam:['Jam or preserves','cup'],flaky:['Flaky sea salt (optional)','']};
+
+// ---------- Saved state (this device only) ----------
+const KEY='cookie-day-1',$=s=>document.querySelector(s);
+let S={ing:{},step:{},mult:{},timers:[],shop:{},skip:{}};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const mult=r=>S.mult[r.id]||1, got=r=>S.ing[r.id]||(S.ing[r.id]={}), did=r=>S.step[r.id]||(S.step[r.id]={});
+const count=r=>r.ing.filter((_,i)=>got(r)[i]).length;
+
+// ---------- Amounts ----------
+const FR=[[0,''],[.125,'⅛'],[.25,'¼'],[1/3,'⅓'],[.375,'⅜'],[.5,'½'],[.625,'⅝'],[2/3,'⅔'],[.75,'¾'],[.875,'⅞'],[1,'']];
+const num=n=>{let w=Math.floor(n+.01),r=Math.max(0,n-w),b=FR.reduce((a,c)=>Math.abs(c[0]-r)<Math.abs(a[0]-r)?c:a);if(b[0]===1)w++;return (w||'')+b[1]||'0'};
+const unit=(n,u)=>!u?'':u==='cup'?(n>1.01?' cups':' cup'):u==='box'?(n>1.01?' boxes':' box'):' '+u;
+const amt=(x,m)=>{if(!x[0])return x[2];const n=x[0]*m;let t=x[2];if(!x[1]&&n>1)t=t.replace(/\begg\b(?! yolk)/,'eggs').replace('yolk','yolks').replace('eggss','eggs');
+  return `<b>${num(n)}${unit(n,x[1])}</b> ${t}${x[4]?` <small class="g">(${x[4]*m} g)</small>`:''}`};
+
+// ---------- Cookie drawings ----------
+const rng=s=>()=>(s=(s*16807)%2147483647)/2147483647;
+const blob=(x,y,r,rand,w)=>{const n=14,p=[];for(let i=0;i<n;i++){const a=i/n*6.283,q=r*(1-w+rand()*w*2);p.push([x+Math.cos(a)*q,y+Math.sin(a)*q])}
+  let d='';p.forEach((c,i)=>{const z=p[(i+1)%n],mx=(c[0]+z[0])/2,my=(c[1]+z[1])/2;d+=i?`Q${c[0].toFixed(1)} ${c[1].toFixed(1)} ${mx.toFixed(1)} ${my.toFixed(1)}`:`M${mx.toFixed(1)} ${my.toFixed(1)}`});
+  const a=p[0],b=p[1];return d+`Q${a[0].toFixed(1)} ${a[1].toFixed(1)} ${((a[0]+b[0])/2).toFixed(1)} ${((a[1]+b[1])/2).toFixed(1)}Z`};
+const DOUGH={chip:['#d9994f','#b87632','#e8b06a'],candy:['#e6b56c','#c48d42','#f1cb8c'],kiss:['#cf8a44','#a9662a','#e0a463'],jam:['#eec682','#cb9a4f','#f7dba6'],raisin:['#9c5a30','#75401f','#b4713f'],oat:['#cf9a5c','#a87538','#e0b47b']};
+function cookie(k,x,y,r,seed){const q=rng(seed),[b,s,l]=DOUGH[k];
+  let o=`<ellipse cx="${x+r*.09}" cy="${y+r*.13}" rx="${r*1.02}" ry="${r}" fill="#2d1513" opacity=".2"/><path d="${blob(x+r*.03,y+r*.05,r,rng(seed),.035)}" fill="${s}"/><path d="${blob(x,y,r*.96,rng(seed),.035)}" fill="${b}"/><path d="${blob(x-r*.12,y-r*.14,r*.72,q,.07)}" fill="${l}" opacity=".55"/>`;
+  const pts=(n,gap,max)=>{const P=[];for(let t=0;P.length<n&&t<500;t++){const a=q()*6.283,d=Math.sqrt(q())*max*r,c=[x+Math.cos(a)*d,y+Math.sin(a)*d];if(P.every(p=>Math.hypot(p[0]-c[0],p[1]-c[1])>gap*r))P.push(c)}return P};
+  const chips=(n)=>pts(n,.33,.76).map(([a,c])=>{const z=r*(.1+q()*.05),t=q()*180;return `<g transform="translate(${a} ${c}) rotate(${t})"><rect x="${-z}" y="${-z*.85}" width="${z*2}" height="${z*1.7}" rx="${z*.5}" fill="#3d1c12"/><rect x="${-z*.6}" y="${-z*.6}" width="${z*.9}" height="${z*.4}" rx="${z*.2}" fill="#75412c"/></g>`}).join('');
+  if(k==='chip')o+=chips(12);
+  if(k==='candy'){const C=['#d42b33','#2e8b4a','#f6c62f','#2f6fc4','#ee7a26'];o+=pts(12,.36,.74).map(([a,c],i)=>`<ellipse cx="${a+r*.02}" cy="${c+r*.035}" rx="${r*.145}" ry="${r*.135}" fill="#8a5a22" opacity=".6"/><circle cx="${a}" cy="${c}" r="${r*.135}" fill="${C[i%5]}"/><ellipse cx="${a-r*.045}" cy="${c-r*.05}" rx="${r*.045}" ry="${r*.028}" fill="#fff" opacity=".7"/>`).join('')}
+  if(k==='raisin')o+=pts(13,.3,.78).map(([a,c])=>`<g transform="translate(${a} ${c}) rotate(${q()*180})"><ellipse rx="${r*.13}" ry="${r*.085}" fill="#2b1220"/><path d="M${-r*.08} ${-r*.02}Q0 ${-r*.06} ${r*.08} 0" stroke="#6b4156" stroke-width="${r*.025}" fill="none"/></g>`).join('');
+  if(k==='oat'){o+=pts(34,.13,.88).map(([a,c])=>`<g transform="translate(${a} ${c}) rotate(${q()*180})"><ellipse rx="${r*.1}" ry="${r*.06}" fill="#f3dcae"/><path d="M${-r*.07} 0H${r*.07}" stroke="#c79a5a" stroke-width="${r*.016}"/></g>`).join('')+chips(8)}
+  if(k==='jam'){o+=`<circle cx="${x}" cy="${y}" r="${r*.52}" fill="#c08c44"/><path d="${blob(x+r*.01,y+r*.02,r*.47,q,.04)}" fill="#8e0f24"/><path d="${blob(x-r*.02,y-r*.02,r*.42,q,.04)}" fill="#c51f38"/><path d="M${x-r*.26} ${y-r*.06}Q${x-r*.22} ${y-r*.27} ${x} ${y-r*.28}" stroke="#ff9aa6" stroke-width="${r*.06}" stroke-linecap="round" fill="none"/>`+pts(26,.1,.9).filter(p=>Math.hypot(p[0]-x,p[1]-y)>r*.58).map(([a,c])=>`<rect x="${a}" y="${c}" width="${r*.035}" height="${r*.035}" fill="#fff"/>`).join('')}
+  if(k==='kiss'){for(let i=0;i<9;i++){const a=i*.7+q()*.3;o+=`<path d="M${x+Math.cos(a)*r*.46} ${y+Math.sin(a)*r*.46}L${x+Math.cos(a+.14)*r*.64} ${y+Math.sin(a+.14)*r*.64}L${x+Math.cos(a)*r*.88} ${y+Math.sin(a)*r*.88}" stroke="#8d501d" stroke-width="${r*.035}" fill="none" stroke-linejoin="round"/>`}
+    o+=pts(40,.1,.9).map(([a,c])=>`<rect x="${a}" y="${c}" width="${r*.035}" height="${r*.035}" fill="#fff" opacity=".85"/>`).join('');
+    o+=`<ellipse cx="${x+r*.05}" cy="${y+r*.1}" rx="${r*.43}" ry="${r*.38}" fill="#7a431a" opacity=".6"/><path d="M${x-r*.4} ${y+r*.08}C${x-r*.4} ${y-r*.22} ${x-r*.1} ${y-r*.3} ${x+r*.02} ${y-r*.62}C${x+r*.08} ${y-r*.3} ${x+r*.4} ${y-r*.2} ${x+r*.4} ${y+r*.08}C${x+r*.4} ${y+r*.36} ${x-r*.4} ${y+r*.36} ${x-r*.4} ${y+r*.08}Z" fill="#4a2214"/><path d="M${x-r*.27} ${y+r*.06}C${x-r*.26} ${y-r*.12} ${x-r*.1} ${y-r*.2} ${x-r*.03} ${y-r*.34}" stroke="#8f5638" stroke-width="${r*.07}" stroke-linecap="round" fill="none"/>`}
+  return o}
+const art=(r,i)=>`<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="320" height="180" fill="${r.bg}"/>${cookie(r.art,38,158,62,i*77+31)}${cookie(r.art,288,28,62,i*91+57)}${cookie(r.art,160,92,70,i*53+19)}</svg>`;
+
+// ---------- Views ----------
+const progress=r=>{const n=count(r),t=r.ing.length,d=r.steps.filter((_,i)=>did(r)[i]).length;
+  return d===r.steps.length?'All done':d?`Step ${d} of ${r.steps.length} done`:n===t?'Ingredients ready':n?`${n} of ${t} ingredients out`:`${t} ingredients`};
+function home(){$('#cards').innerHTML=R.map((r,i)=>`<a class="card" href="#${r.id}">${art(r,i)}<div><h2>${r.name}</h2><p>${r.oven}, ${r.bake}${r.chill?`, chill ${r.chill}`:''}</p><p class="prog">${progress(r)}</p></div></a>`).join('')}
+function recipe(r){const m=mult(r),i=R.indexOf(r);
+  $('#recipe').innerHTML=`<div class="bar"><a class="btn ghost" href="#recipes">All recipes</a><a class="btn ghost" href="#${R[(i+1)%R.length].id}">Next: ${R[(i+1)%R.length].name}</a></div>
+  <article class="sheet"><div class="hero"><div><h1>${r.name}</h1><dl class="facts"><div><dt>Oven</dt><dd>${r.oven}</dd></div><div><dt>Bake</dt><dd>${r.bake}</dd></div>${r.chill?`<div><dt>Chill first</dt><dd>${r.chill}</dd></div>`:''}${r.makes?`<div><dt>Cookies</dt><dd>${r.makes*m}</dd></div>`:''}</dl></div>${art(r,i)}</div>
+  <div class="body"><div class="head"><h2>Ingredients</h2><div class="seg" role="group" aria-label="Batches"><span>Batches</span>${[1,2,3].map(n=>`<button id="batch-${n}" data-mult="${n}" aria-pressed="${n===m}">${n}×</button>`).join('')}</div></div>
+  <ul class="list">${r.ing.map((x,j)=>`<li><label><input type="checkbox" id="ing-${j}" data-ing="${j}" ${got(r)[j]?'checked':''}><span>${amt(x,m)}</span></label></li>`).join('')}</ul>
+  <div class="row"><p id="ready" aria-live="polite"></p><button id="clear" class="pale" data-clear>Start over</button></div>
+  <div class="head"><h2>Instructions</h2></div>
+  <ol class="steps">${r.steps.map((s,j)=>{const a=Array.isArray(s),on=!!did(r)[j];return `<li class="${on?'done':''}"><button class="num" id="step-${j}" data-step="${j}" aria-pressed="${on}" aria-label="Mark step ${j+1} done">${on?'✓':j+1}</button><div><p>${a?s[0]:s}</p>${a?`<div class="tb"><button class="gold" id="timer-${j}" data-timer="${s[1][1]}" data-label="${s[1][0]}">Start ${s[1][1]} min timer</button></div>`:''}</div></li>`}).join('')}</ol>
+  ${r.tip?`<p class="tip">${r.tip}</p>`:''}${r.src?`<p class="src"><a href="${r.src[1]}" target="_blank" rel="noopener">${r.src[0]}</a></p>`:''}</div></article>`;ready(r)}
+function ready(r){const n=count(r),t=r.ing.length;$('#ready').textContent=n===t?'Everything is out. Time to bake!':`${n} of ${t} out and ready`}
+function shop(){const T={},W={};R.filter(r=>!S.skip[r.id]).forEach(r=>r.ing.forEach(x=>{const k=x[3]==='yolk'?'egg':x[3];T[k]=(T[k]||0)+x[0]*mult(r);(W[k]=W[k]||new Set).add(r.name)}));
+  const keys=Object.keys(SHOP).filter(k=>k in T);
+  const q=k=>{let n=T[k],u=SHOP[k][1];if(!n)return '';if(u==='cup')n=Math.ceil(n*4-.01)/4;return `<b>${num(n)}${unit(n,u)}</b> `};
+  const note=k=>k==='butter'?`${num(Math.ceil(T[k]*2-.01))} sticks, for `:k==='egg'&&!S.skip.thumbprints?'including the thumbprint yolks, for ':'for ';
+  $('#shop').innerHTML=`<div class="bar"><a class="btn ghost" href="#recipes">All recipes</a></div><article class="sheet"><div class="body"><div class="head"><h1 style="font-size:clamp(32px,5vw,44px)">Shopping list</h1></div>
+  <p style="margin:0 0 14px;max-width:66ch">Totals for the recipes and batch sizes you’ve picked. Cups are rounded up to the next quarter. Buy a little extra sugar for rolling the blossoms.</p>
+  <div class="tb seg" style="flex-wrap:wrap;margin-bottom:22px">${R.map(r=>`<button id="pick-${r.id}" data-pick="${r.id}" aria-pressed="${!S.skip[r.id]}">${r.name}${mult(r)>1?` ${mult(r)}×`:''}</button>`).join('')}</div>
+  ${keys.length?`<ul class="list">${keys.map(k=>`<li><label><input type="checkbox" id="shop-${k}" data-shop="${k}" ${S.shop[k]?'checked':''}><span>${q(k)}${SHOP[k][0]}<br><small>${note(k)}${W[k].size===R.length?'every recipe':[...W[k]].join(', ').toLowerCase().replace(/m&amp;m/g,'M&amp;M')}</small></span></label></li>`).join('')}</ul>`:'<p>Pick at least one recipe to see its ingredients.</p>'}</div></article>`}
+let cur=null,undo=null;
+function route(){const h=location.hash.slice(1);cur=R.find(r=>r.id===h)||null;undo=null;
+  $('#home').hidden=!!cur||h==='shopping';$('#recipe').hidden=!cur;$('#shop').hidden=h!=='shopping';
+  if(cur)recipe(cur);else if(h==='shopping')shop();else home();$('#scroll').scrollTop=0}
+
+// ---------- Timers ----------
+let ac=null;
+const wake=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state!=='running')ac.resume()}catch(e){}};
+function chime(){if(!ac||ac.state!=='running')return;[784,988,1175,1568].forEach((f,i)=>{const t=ac.currentTime+i*.2,o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.5,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.9);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+1)})}
+const left=t=>{const s=Math.max(0,Math.ceil((t.end-Date.now())/1000));return s?`${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`:'Time’s up'};
+function dock(){$('#dock').innerHTML=S.timers.map(t=>{const r=R.find(r=>r.id===t.r);return r?`<div class="timer ${t.up?'up':''}" data-t="${t.id}"><a href="#${r.id}">${r.name}: ${t.label.toLowerCase()}<b>${left(t)}</b></a><button class="pale" data-add="${t.id}" aria-label="Add one minute">+1 min</button><button class="pale" data-stop="${t.id}">${t.up?'Done':'Stop'}</button></div>`:''}).join('')}
+let beat=0;
+function tick(){let ch=false,ring=false;S.timers.forEach(t=>{const late=Date.now()-t.end;if(late>=0&&!t.up){t.up=true;ch=true;beat=0;$('#say').textContent=`${R.find(r=>r.id===t.r)?.name.replace('&amp;','&')||''} ${t.label.toLowerCase()} timer is up`}if(t.up&&late<90000)ring=true;const b=document.querySelector(`[data-t="${t.id}"] b`);if(b)b.textContent=left(t)});
+  if(ch){save();dock()}if(ring&&beat++%6===0)chime()}
+// Keep the screen on where the browser allows it
+let lock=null;const stay=async()=>{try{if(navigator.wakeLock&&(!lock||lock.released))lock=await navigator.wakeLock.request('screen')}catch(e){}};
+document.addEventListener('visibilitychange',()=>{if(!document.hidden){stay();tick()}});
+
+// ---------- Taps ----------
+document.addEventListener('click',e=>{wake();stay();const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+  if(d.mult){S.mult[cur.id]=+d.mult;save();const y=$('#scroll').scrollTop;recipe(cur);$('#scroll').scrollTop=y;$('#batch-'+d.mult).focus({preventScroll:true})}
+  else if(d.step){const s=did(cur),on=s[d.step]=!s[d.step];save();b.setAttribute('aria-pressed',on);b.textContent=on?'✓':+d.step+1;b.closest('li').classList.toggle('done',on)}
+  else if(d.timer){S.timers.push({id:Date.now(),r:cur.id,label:d.label,end:Date.now()+d.timer*60000});save();dock()}
+  else if(d.add){const t=S.timers.find(t=>t.id==d.add);t.end=Math.max(t.end,Date.now())+60000;t.up=false;save();dock()}
+  else if(d.stop){S.timers=S.timers.filter(t=>t.id!=d.stop);save();dock()}
+  else if(d.pick){S.skip[d.pick]=!S.skip[d.pick];save();const y=$('#scroll').scrollTop;shop();$('#scroll').scrollTop=y;$('#pick-'+d.pick).focus({preventScroll:true})}
+  else if('clear' in d){const was=undo;if(was){S.ing[cur.id]=was[0];S.step[cur.id]=was[1];undo=null}else{undo=[S.ing[cur.id]||{},S.step[cur.id]||{}];S.ing[cur.id]={};S.step[cur.id]={}}
+    save();const y=$('#scroll').scrollTop;recipe(cur);$('#scroll').scrollTop=y;$('#clear').textContent=undo?'Undo start over':'Start over'}
+});
+document.addEventListener('change',e=>{const d=e.target.dataset;if(d.ing){got(cur)[d.ing]=e.target.checked;if(undo){undo=null;$('#clear').textContent='Start over'}ready(cur)}else if(d.shop)S.shop[d.shop]=e.target.checked;save()});
+
+// ---------- Christmas border ----------
+function decor(){const W=innerWidth,H=innerHeight,f=Math.min(56,Math.max(22,W*.056)),q=rng(2412),c=f*.46,P=['','',''];
+  const sides=[[c,c,W-c,c],[W-c,c,W-c,H-c],[W-c,H-c,c,H-c],[c,H-c,c,c]];
+  for(const[x1,y1,x2,y2]of sides){const L=Math.hypot(x2-x1,y2-y1),a=Math.atan2(y2-y1,x2-x1);
+    for(let d=0;d<L;d+=f*.085){const x=x1+Math.cos(a)*d,y=y1+Math.sin(a)*d;for(let k=0;k<3;k++){const s=q()<.5?-1:1,t=a+s*(.45+q()*.85),l=f*(.36+q()*.26)*(k===2?.8:1),j=(q()-.5)*f*.22,X=x-Math.sin(a)*j,Y=y+Math.cos(a)*j;P[k]+=`M${X.toFixed(1)} ${Y.toFixed(1)}l${(Math.cos(t)*l).toFixed(1)} ${(Math.sin(t)*l).toFixed(1)}`}}}
+  let o=['#0f4a31','#1f6e46','#4c9a62'].map((k,i)=>`<path d="${P[i]}" stroke="${k}" stroke-width="${f*(.07-i*.014)}" stroke-linecap="round" fill="none"/>`).join('');
+  const bulbs=['#ffd75e','#ff5a4f','#7fd4ff','#ffffff'],balls=[['#d4202f','#8f0f1f','#ff8a8a'],['#f0b52e','#b57a10','#ffe59a'],['#e9f3f6','#a9c3cc','#ffffff']];let n=0,m=0;
+  for(const[x1,y1,x2,y2]of sides){const L=Math.hypot(x2-x1,y2-y1),a=Math.atan2(y2-y1,x2-x1),N=Math.max(3,Math.round(L/(f*1.35))),at=(d,w)=>[x1+Math.cos(a)*d-Math.sin(a)*w,y1+Math.sin(a)*d+Math.cos(a)*w];
+    let w='';for(let i=0;i<=N*4;i++){const[x,y]=at(L*i/N/4,Math.sin(i*Math.PI/4)*f*.2);w+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}
+    o+=`<path d="${w}" stroke="#0a2a1c" stroke-width="${f*.035}" fill="none"/>`;
+    for(let i=1;i<N;i++){const[x,y]=at(L*i/N,Math.sin(i*Math.PI)*0+(i%2?.16:-.16)*f);
+      if(i%4===2){const[k,s,h]=balls[m++%3],r=f*.27;o+=`<rect x="${x-r*.25}" y="${y-r*1.28}" width="${r*.5}" height="${r*.4}" rx="${r*.1}" fill="#c99a2c"/><circle cx="${x}" cy="${y}" r="${r}" fill="${s}"/><circle cx="${x-r*.09}" cy="${y-r*.1}" r="${r*.87}" fill="${k}"/><ellipse cx="${x-r*.36}" cy="${y-r*.4}" rx="${r*.22}" ry="${r*.15}" fill="${h}" transform="rotate(-35 ${x-r*.36} ${y-r*.4})"/>`}
+      else{const k=bulbs[n++%4];o+=`<g class="tw" style="animation-delay:${-(n*.7%3.2)}s"><circle cx="${x}" cy="${y}" r="${f*.2}" fill="${k}" opacity=".28"/><ellipse cx="${x}" cy="${y}" rx="${f*.085}" ry="${f*.115}" fill="${k}"/></g>`}}}
+  // holly in the top corners
+  const leaf=(r)=>`<g transform="rotate(${r})"><path d="M0 0Q6 -12 14 -9Q18 -17 27 -11Q35 -16 46 0Q35 16 27 11Q18 17 14 9Q6 12 0 0Z" fill="#2c8a4f"/><path d="M0 0Q6 12 14 9Q18 17 27 11Q35 16 46 0Z" fill="#16613a"/><path d="M3 0H42" stroke="#8fd0a0" stroke-width="1.4"/></g>`;
+  const holly=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${f/44})">${leaf(-8)}${leaf(98)}${leaf(45)}${[[0,0],[13,3],[4,13]].map(b=>`<circle cx="${b[0]}" cy="${b[1]}" r="7.5" fill="#a50f20"/><circle cx="${b[0]-1}" cy="${b[1]-1}" r="6" fill="#df2b3a"/><circle cx="${b[0]-3}" cy="${b[1]-3}" r="1.7" fill="#fff"/>`).join('')}</g>`;
+  o+=holly(f*.4,f*.4,0)+holly(W-f*.4,f*.4,90);
+  // bow at the top, candy canes at the sides, gingerbread friends at the bottom
+  o+=`<g transform="translate(${W/2} ${f*.5}) scale(${f/46})"><path d="M-4 4L-22 40L-11 36L-5 44L4 6ZM4 4L22 40L11 36L5 44L-4 6Z" fill="#9c1122"/><path d="M0 0C-14 -24 -44 -24 -42 0C-44 22 -14 18 0 0ZM0 0C14 -24 44 -24 42 0C44 22 14 18 0 0Z" fill="#d8263a"/><path d="M-8 0C-18 -11 -32 -12 -33 0C-32 10 -18 8 -8 0ZM8 0C18 -11 32 -12 33 0C32 10 18 8 8 0Z" fill="#8c0d1d"/><rect x="-9" y="-10" width="18" height="20" rx="6" fill="#ef4a59"/></g>`;
+  const cane=(x,s)=>`<g transform="translate(${x} ${H*.5}) scale(${s*f/50} ${f/50}) rotate(-12)"><path d="M0 42V-18A13 13 0 0 1 26 -18V-10" stroke="#8f0f1f" stroke-width="13" stroke-linecap="round" fill="none"/><path d="M0 42V-18A13 13 0 0 1 26 -18V-10" stroke="#fff" stroke-width="10.5" stroke-linecap="round" fill="none"/><path d="M0 42V-18A13 13 0 0 1 26 -18V-10" stroke="#dc2437" stroke-width="10.5" stroke-dasharray="7 8" fill="none"/></g>`;
+  o+=cane(f*.36,1)+cane(W-f*.36,-1);
+  const man=(x,r)=>`<g transform="translate(${x} ${H-f*.86}) rotate(${r}) scale(${f/58})"><g stroke="#7a4018" stroke-width="21" stroke-linecap="round" fill="#7a4018"><path d="M-24 -4H24M0 0L-13 32M0 0L13 32M0 -4V12"/><circle cy="-27" r="9"/></g><g stroke="#b86a2e" stroke-width="17" stroke-linecap="round" fill="#b86a2e"><path d="M-24 -4H24M0 0L-13 32M0 0L13 32M0 -4V12"/><circle cy="-27" r="9"/></g><path d="M-27 -10v12M27 -10v12M-19 29l11 5M19 29l-11 5M-7 -23Q0 -16 7 -23" stroke="#fff" stroke-width="2.6" stroke-linecap="round" fill="none"/><circle cx="-5" cy="-31" r="2.2" fill="#2d1513"/><circle cx="5" cy="-31" r="2.2" fill="#2d1513"/><circle cy="-4" r="3" fill="#d8263a"/><circle cy="7" r="3" fill="#d8263a"/></g>`;
+  o+=man(f*.86,10)+man(W-f*.86,-10);
+  const s=$('#decor');s.setAttribute('viewBox',`0 0 ${W} ${H}`);s.innerHTML=o}
+let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(decor,120)});
+addEventListener('hashchange',route);
+decor();route();dock();tick();setInterval(tick,500);stay();
+}
+</script>
+</body>
+</html>
